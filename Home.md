@@ -18,6 +18,8 @@ A program filenak módosítása.
 pl ha szeretnétek változtatni a kódoláson akkor package.json fileban lehet ezeket változatni.
 
 ## Intellisense hozzáadása
+
+[Funkciók táblázata](https://docs.google.com/spreadsheets/d/1EFN0didaqiVevyJHVX-sm9Fpcd9oT1DZVRRYkB7eSH0/edit?usp=sharing)
 Az intellisense-t először is definiálni kell az alábbi módon
 ```
 load_pdf_fontCompletion.insertText=new vscode.SnippetString('load_pdf_font "${1|T1,TB,A1,AB,AIB|}"')
